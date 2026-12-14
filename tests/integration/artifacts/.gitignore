@@ -1,5 +1,0 @@
-# Ignore all generated integration-test artifacts, but keep this directory
-# present in fresh checkouts.
-*
-!.gitignore
-!.gitkeep
